@@ -128,13 +128,11 @@ Output:
 
 <img width="1622" height="715" alt="image" src="https://github.com/user-attachments/assets/ebe2cdbd-5a9f-473b-bcf2-490a6f5b71e5" />
 
-<img width="1560" height="719" alt="image" src="https://github.com/user-attachments/assets/cace8b7c-5c66-46a9-9838-87c64b0ef630" />
+<img width="1532" height="909" alt="image" src="https://github.com/user-attachments/assets/b2a210cb-2dfe-400a-925b-424080beba62" />
 
 <img width="1331" height="800" alt="image" src="https://github.com/user-attachments/assets/4a4b7d3f-f693-437d-bda3-481d24ebabbb" />
 
-
-<img width="1532" height="909" alt="image" src="https://github.com/user-attachments/assets/b2a210cb-2dfe-400a-925b-424080beba62" />
-
+<img width="1560" height="719" alt="image" src="https://github.com/user-attachments/assets/cace8b7c-5c66-46a9-9838-87c64b0ef630" />
 
 ## Acknowledgement
 
