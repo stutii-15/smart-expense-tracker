@@ -119,12 +119,12 @@ Electronics and Computer Engineering Student
 Output:
 <img width="1409" height="923" alt="image" src="https://github.com/user-attachments/assets/f583f53e-c062-4483-94aa-af2c9429b157" />
 
-
-<img width="1800" height="920" alt="image" src="https://github.com/user-attachments/assets/d89b7208-64ac-4c32-a19c-660f2c465ec8" />
-
 <img width="1919" height="933" alt="image" src="https://github.com/user-attachments/assets/297a5998-521b-4b53-a2dd-1d412c72f7e5" />
 
 <img width="1915" height="919" alt="image" src="https://github.com/user-attachments/assets/0e2b8e35-c92a-425b-b24b-b707dba3d7b8" />
+
+
+<img width="1800" height="920" alt="image" src="https://github.com/user-attachments/assets/d89b7208-64ac-4c32-a19c-660f2c465ec8" />
 
 <img width="1622" height="715" alt="image" src="https://github.com/user-attachments/assets/ebe2cdbd-5a9f-473b-bcf2-490a6f5b71e5" />
 
