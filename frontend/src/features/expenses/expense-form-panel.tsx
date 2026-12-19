@@ -87,8 +87,8 @@ export function ExpenseFormPanel({
         />
         <Input
           label="Amount"
-          min="0"
-          step="0.01"
+          min="1"
+          step="1"
           type="number"
           value={amount}
           onChange={(event) => setAmount(event.target.value)}

@@ -40,8 +40,8 @@ export function GoalFormModal({
         {error ? <ErrorAlert message={error} /> : null}
         <Input
           label="Goal limit"
-          min="0"
-          step="0.01"
+          min="1"
+          step="1"
           type="number"
           value={goalLimit}
           onChange={(event) => setGoalLimit(event.target.value)}

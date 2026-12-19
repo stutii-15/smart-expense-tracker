@@ -6,3 +6,26 @@
 .worktrees/
 .codex/**
 .pytest_cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# IDE settings
+.vscode/
+
+# Logs
+*.log
