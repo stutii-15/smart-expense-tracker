@@ -115,9 +115,9 @@ Electronics and Computer Engineering Student
 
 [GitHub Profile](https://github.com/stutii-15)
 
-<img width="1917" height="934" alt="image" src="https://github.com/user-attachments/assets/de6d36c7-0784-4f7b-b8bf-2ef2cba28fd7" />
 
-<img width="1559" height="913" alt="image" src="https://github.com/user-attachments/assets/1eb07c29-4637-49cf-bb10-3b7a889d4250" />
+Output:
+<img width="1409" height="923" alt="image" src="https://github.com/user-attachments/assets/f583f53e-c062-4483-94aa-af2c9429b157" />
 
 
 <img width="1800" height="920" alt="image" src="https://github.com/user-attachments/assets/d89b7208-64ac-4c32-a19c-660f2c465ec8" />
